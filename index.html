@@ -114,6 +114,11 @@ footer .pin{font-size:44px;margin:0;color:var(--cream)}
 .card a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
 .card .iban{margin-top:10px;font-size:15px;word-break:break-all}
 .gala .frame{margin-top:50px}
+.card.wide{grid-column:1/-1}
+.card .sh{margin:14px 0 4px;font:400 13px 'Josefin Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.card .sh:first-of-type{margin-top:6px}
+.card ul{margin:0;padding-left:20px;font:400 17px/1.5 'Cormorant Garamond',serif}
+.card .nt{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -183,7 +188,7 @@ footer .pin{font-size:44px;margin:0;color:var(--cream)}
   <div class="panel">
     <h2 style="color:var(--navy);font-size:clamp(28px,7vw,40px)">Detalles para el viaje</h2>
     <div class="cards">
-      <div class="card"><h3>Alojamiento</h3><p>Por la zona de la plaza: <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=La+Posada+de+San+Jos%C3%A9+Cuenca">La Posada de San José</a>, un lugar con mucho encanto, <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Leonor+de+Aquitania+Cuenca">Leonor de Aquitania</a> y la <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hospeder%C3%ADa+del+Seminario+Cuenca">Hospedería del Seminario</a>. Por la parte baja: el <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Ar%C3%A9valo+Cuenca">Hotel Arévalo</a> y el <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hostal+Cort%C3%A9s+Cuenca">Hostal Cortés</a>. Septiembre es temporada alta, así que os aconsejamos reservar con tiempo. Para cualquier duda, no dudéis en contactar con Javi (<a href="tel:+34644113191">+34 644 11 31 91</a>) o con Ali (<a href="tel:+33771592219">+33 7 71 59 22 19</a>).</p></div>
+      <div class="card wide"><h3>Alojamiento</h3><p class="sh">Por la zona de la plaza</p><ul><li><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=La+Posada+de+San+Jos%C3%A9+Cuenca">La Posada de San José</a>, un lugar con mucho encanto</li><li><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Leonor+de+Aquitania+Cuenca">Hotel Leonor de Aquitania</a></li><li><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hospeder%C3%ADa+del+Seminario+Cuenca">Hospedería del Seminario</a></li></ul><p class="sh">Por la parte baja</p><ul><li><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Ar%C3%A9valo+Cuenca">Hotel Arévalo</a></li><li><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hostal+Cort%C3%A9s+Cuenca">Hostal Cortés</a></li></ul><p class="nt">Septiembre es temporada alta, así que os aconsejamos reservar con tiempo.</p><p class="nt">Para cualquier duda, no dudéis en contactar con Javi (<a href="tel:+34644113191">+34 644 11 31 91</a>) o con Ali (<a href="tel:+33771592219">+33 7 71 59 22 19</a>).</p></div>
       <div class="card"><h3>Cómo llegar</h3><p>El aparcamiento del Parador es limitado, así que os recomendamos aparcar en el <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Aparcamiento+Castillo+Cuenca">parking del castillo</a>, al aire libre y gratuito.</p></div>
       <div class="card"><h3>Obsequios</h3><p>Vuestra presencia es el mejor regalo. Si queréis tener un detalle, podéis enviar vuestros obsequios a las siguientes cuentas:</p><p class="iban"><b>Francisco Javier FERNANDEZ</b><br>IBAN FR7614518292670913662394038<br>BIC FTNOFRP1XXX</p><p class="iban"><b>Alicia GUTIERREZ FERNANDEZ</b><br>IBAN FR7614518292670013742754024<br>BIC FTNOFRP1XXX</p></div>
       <div class="card"><h3>Niños</h3><p>Los niños son bienvenidos. ¡Contamos con ellos!</p></div>
@@ -223,7 +228,7 @@ footer .pin{font-size:44px;margin:0;color:var(--cream)}
     if(io)io.observe(el);else el.classList.add('in');
   });
   // Pega aquí la URL de tu Apps Script (termina en /exec). Vacío = se usa el correo.
-  var SHEETS_URL='https://script.google.com/macros/s/AKfycbyFMnIbE68lSX5dsq5r4EZyDuxoGYbs0JmJy3_SNUHB5E2frkE6Tw1k7MEVs4d_CbxH/exec';
+  var SHEETS_URL='https://script.google.com/macros/s/AKfycbw8anCC9OdjD5r4Mtv9JEpmhtGuVMq-KLHd1NGFF4E8Qmz-FIMNvn_klJSZWGZMXPJk/exec';
   var num=document.getElementById('num'),ac=document.getElementById('acomp');
   num.addEventListener('change',function(){
     var k=parseInt(num.value,10)||0,cur=ac.querySelectorAll('input').length;
